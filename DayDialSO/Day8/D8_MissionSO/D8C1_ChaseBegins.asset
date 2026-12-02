@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65bae66015e5d9e4e89d98802da3dc04, type: 3}
+  m_Name: D8C1_ChaseBegins
+  m_EditorClassIdentifier: 
+  startDelay: 2
+  showPrefix: 0
+  dialogueSequence:
+  - text: Advisor - We're actually out. No more endless nights... Sun and blue sky
+      are right over that horizon.
+    duration: 5
+    pauseAfterDuration: 0.2
+  - text: Lady - Wait... Is that a boat behind us?
+    duration: 4
+    pauseAfterDuration: 0.2
+  - text: T - Moving too damn fast for a drift
+    duration: 4
+    pauseAfterDuration: 0.2
+  - text: 'Lady - They''re heading straight for us. '
+    duration: 4
+    pauseAfterDuration: 1
+  - text: T - What the fuck? What is wrong with this guy?!
+    duration: 4.5
+    pauseAfterDuration: 0.2
+  - text: Advisor - Was it a setup? Did he just rat us out and jump ship?
+    duration: 5.5
+    pauseAfterDuration: 0.2
+  - text: T - I don't think it was a setup, but he definitely knew something
+    duration: 5
+    pauseAfterDuration: 0.2
+  - text: Lady - Who cares why he jumped?! Look how close they are!
+    duration: 4.5
+    pauseAfterDuration: 0.2
+  - text: T - You hold the helm straight! Do NOT stop this boat, no matter what happens!
+    duration: 5.5
+    pauseAfterDuration: 0.2
+  - text: T - And we wait until they're in range... then we open fire.
+    duration: 5
+    pauseAfterDuration: 0.2
